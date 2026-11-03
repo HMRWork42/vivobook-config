@@ -190,3 +190,7 @@ Direct3D version: 1.611.1-81528511
 DXCore version: 10.0.26100.1-240331-1435.ge-release
 Windows version: 10.0.26300.9711
 
+PS C:\WINDOWS\system32> wsl --list --verbose
+  NAME              STATE           VERSION
+* FedoraLinux-44    Stopped         2
+
